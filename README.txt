@@ -1,0 +1,14 @@
+# WEBSITE CODE EXTRACTION REPORT
+
+Website: https://hgcheats.online/painel/reset_temp.php?key=23b8bc5ed8ec494ddadde87767ca7532b081d8341505618d7843c988ac15f6f0
+Extraction Date: 2026-01-20 08:09:58
+
+## Summary:
+- HTML FILES: 1
+- CSS FILES: 1
+- JAVASCRIPT FILES: 1
+- PHP FILES: 1
+- API ENDPOINTS: 0
+- WORKERS.DEV URLs: 0
+
+⚡ POWERED BY NR-TEAM
